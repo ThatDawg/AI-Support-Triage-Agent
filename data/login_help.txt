@@ -1,0 +1,1 @@
+If a user forgets their password, they should use the password reset link on the login page.
